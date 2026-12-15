@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend
-  namespace: three-tier
+  namespace: three-tier-argocd
 spec:
   replicas: 2
   selector:
@@ -23,3 +23,4 @@ spec:
   
   
  
+
